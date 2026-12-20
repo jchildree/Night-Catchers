@@ -171,3 +171,21 @@ All workers are `@HiltWorker` with `@AssistedInject`. Scheduled on app creation 
 ## Reference
 
 `DESIGN_GUIDE.md` — visual system, AR filter catalogue, pet system details, and recommended build order. Consult before making visual or UX changes.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in GitHub Issues (`gh` CLI). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default canonical label strings (needs-triage, needs-info, ready-for-agent, ready-for-human, wontfix). See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `CONTEXT.md` + `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+### Product vision
+
+`design-docs/product-vision.md` holds the original design intent (mini-games, AR filters, pet system). It is a plan, not current state: the code above is the source of truth.
