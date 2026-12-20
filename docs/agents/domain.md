@@ -28,4 +28,4 @@ If the concept isn't in the glossary yet - either you're inventing language the 
 
 If your output contradicts an existing ADR, surface it explicitly rather than silently overriding:
 
-> _Contradicts ADR-0007 - but worth reopening because…_
+> _Contradicts ADR-0007 - but worth reopening because..._
